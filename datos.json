@@ -1,12 +1,12 @@
 {
-  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-15 12:35:58",
+  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-15 12:41:07",
   "kpis": {
-    "pptoSiroc": "$44,182,461.52",
-    "contratado": "$40,463,027.78",
+    "pptoSiroc": "$22,091,230.76",
+    "contratado": "$20,426,393.89",
     "facturado": "$2,205,908.50",
     "pagado": "$2,367,208.50",
-    "saldoPendiente": "$38,095,819.28",
-    "porcentajePagado": "5.9%"
+    "saldoPendiente": "$18,059,185.39",
+    "porcentajePagado": "11.6%"
   },
   "sucursales": [
     {
@@ -160,22 +160,22 @@
       "porcentaje": "0.0%"
     },
     {
-      "nombre": "TOTALES:",
-      "pptoSiroc": "$22,091,230.76",
-      "contratado": "$20,231,513.89",
+      "nombre": "COMALCALCO",
+      "pptoSiroc": "$0.00",
+      "contratado": "$194,880.00",
       "facturado": "$0.00",
       "pagado": "$0.00",
-      "saldo": "$20,231,513.89",
+      "saldo": "$194,880.00",
       "estatus": "Sin pendientes",
       "porcentaje": "0.0%"
     }
   ],
   "totalConsolidado": {
-    "pptoSiroc": "$0.00",
-    "contratado": "$0.00",
-    "facturado": "$0.00",
-    "pagado": "$0.00",
-    "saldo": "$0.00",
-    "porcentaje": "0.0%"
+    "pptoSiroc": "$22,091,230.76",
+    "contratado": "$20,426,393.89",
+    "facturado": "$2,205,908.50",
+    "pagado": "$2,367,208.50",
+    "saldo": "$18,059,185.39",
+    "porcentaje": "11.6%"
   }
 }
