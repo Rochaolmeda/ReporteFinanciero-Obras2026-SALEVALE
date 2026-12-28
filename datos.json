@@ -1,9 +1,9 @@
 {
-  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-28 08:52:58",
+  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-28 08:57:18",
   "kpis": {
     "pptoSiroc": "$22,091,230.76",
     "contratado": "$20,426,393.89",
-    "facturado": "$14,372,898.50",
+    "facturado": "$14,534,198.50",
     "pagado": "$14,534,198.50",
     "saldoPendiente": "$5,892,195.39",
     "porcentajePagado": "71.2%"
@@ -103,7 +103,7 @@
       "nombre": "LA PAZ",
       "pptoSiroc": "$1,830,049.84",
       "contratado": "$1,833,095.00",
-      "facturado": "$819,565.00",
+      "facturado": "$980,865.00",
       "pagado": "$980,865.00",
       "saldo": "$852,230.00",
       "estatus": "Sin pendientes",
@@ -173,7 +173,7 @@
   "totalConsolidado": {
     "pptoSiroc": "$22,091,230.76",
     "contratado": "$20,426,393.89",
-    "facturado": "$14,372,898.50",
+    "facturado": "$14,534,198.50",
     "pagado": "$14,534,198.50",
     "saldo": "$5,892,195.39",
     "porcentaje": "71.2%"
