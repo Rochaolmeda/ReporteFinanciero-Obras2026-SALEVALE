@@ -1,12 +1,12 @@
 {
-  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-28 08:57:18",
+  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-28 11:10:44",
   "kpis": {
     "pptoSiroc": "$22,091,230.76",
-    "contratado": "$20,426,393.89",
-    "facturado": "$14,534,198.50",
-    "pagado": "$14,534,198.50",
-    "saldoPendiente": "$5,892,195.39",
-    "porcentajePagado": "71.2%"
+    "contratado": "$20,414,511.17",
+    "facturado": "$14,544,338.50",
+    "pagado": "$14,549,195.78",
+    "saldoPendiente": "$5,865,315.39",
+    "porcentajePagado": "71.3%"
   },
   "sucursales": [
     {
@@ -42,12 +42,12 @@
     {
       "nombre": "ZAMORA",
       "pptoSiroc": "$1,556,613.81",
-      "contratado": "$1,400,275.00",
-      "facturado": "$647,581.00",
-      "pagado": "$647,581.00",
+      "contratado": "$1,415,272.28",
+      "facturado": "$657,721.00",
+      "pagado": "$662,578.28",
       "saldo": "$752,694.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "46.2%"
+      "porcentaje": "46.8%"
     },
     {
       "nombre": "JUÁREZ \n(PTO. PEÑASCO)",
@@ -162,20 +162,20 @@
     {
       "nombre": "COMALCALCO",
       "pptoSiroc": "$0.00",
-      "contratado": "$194,880.00",
+      "contratado": "$168,000.00",
       "facturado": "$0.00",
       "pagado": "$0.00",
-      "saldo": "$194,880.00",
+      "saldo": "$168,000.00",
       "estatus": "Sin pendientes",
       "porcentaje": "0.0%"
     }
   ],
   "totalConsolidado": {
     "pptoSiroc": "$22,091,230.76",
-    "contratado": "$20,426,393.89",
-    "facturado": "$14,534,198.50",
-    "pagado": "$14,534,198.50",
-    "saldo": "$5,892,195.39",
-    "porcentaje": "71.2%"
+    "contratado": "$20,414,511.17",
+    "facturado": "$14,544,338.50",
+    "pagado": "$14,549,195.78",
+    "saldo": "$5,865,315.39",
+    "porcentaje": "71.3%"
   }
 }
