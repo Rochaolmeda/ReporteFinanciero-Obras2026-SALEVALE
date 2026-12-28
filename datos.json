@@ -1,12 +1,12 @@
 {
-  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-15 12:41:07",
+  "subtitulo": "Consolidado de sucursales • Última actualización: 2026-12-28 08:52:58",
   "kpis": {
     "pptoSiroc": "$22,091,230.76",
     "contratado": "$20,426,393.89",
-    "facturado": "$2,205,908.50",
-    "pagado": "$2,367,208.50",
-    "saldoPendiente": "$18,059,185.39",
-    "porcentajePagado": "11.6%"
+    "facturado": "$14,372,898.50",
+    "pagado": "$14,534,198.50",
+    "saldoPendiente": "$5,892,195.39",
+    "porcentajePagado": "71.2%"
   },
   "sucursales": [
     {
@@ -23,141 +23,141 @@
       "nombre": "SOMBRERETE",
       "pptoSiroc": "$1,278,829.31",
       "contratado": "$1,097,287.00",
-      "facturado": "$148,175.00",
-      "pagado": "$148,175.00",
-      "saldo": "$949,112.00",
+      "facturado": "$1,051,843.00",
+      "pagado": "$1,051,843.00",
+      "saldo": "$45,444.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "13.5%"
+      "porcentaje": "95.9%"
     },
     {
       "nombre": "LINARES",
       "pptoSiroc": "$1,035,000.00",
       "contratado": "$1,488,097.00",
-      "facturado": "$354,020.00",
-      "pagado": "$354,020.00",
-      "saldo": "$1,134,077.00",
+      "facturado": "$1,672,807.00",
+      "pagado": "$1,672,807.00",
+      "saldo": "-$184,710.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "23.8%"
+      "porcentaje": "112.4%"
     },
     {
       "nombre": "ZAMORA",
       "pptoSiroc": "$1,556,613.81",
       "contratado": "$1,400,275.00",
-      "facturado": "$186,000.00",
-      "pagado": "$186,000.00",
-      "saldo": "$1,214,275.00",
+      "facturado": "$647,581.00",
+      "pagado": "$647,581.00",
+      "saldo": "$752,694.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "13.3%"
+      "porcentaje": "46.2%"
     },
     {
       "nombre": "JUÁREZ \n(PTO. PEÑASCO)",
       "pptoSiroc": "$2,198,389.78",
       "contratado": "$1,441,659.00",
-      "facturado": "$138,750.00",
-      "pagado": "$138,750.00",
-      "saldo": "$1,302,909.00",
+      "facturado": "$385,938.00",
+      "pagado": "$385,938.00",
+      "saldo": "$1,055,721.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "9.6%"
+      "porcentaje": "26.8%"
     },
     {
       "nombre": "CELAYA",
       "pptoSiroc": "$1,614,781.01",
       "contratado": "$1,286,868.00",
-      "facturado": "$150,000.00",
-      "pagado": "$150,000.00",
-      "saldo": "$1,136,868.00",
+      "facturado": "$1,401,471.00",
+      "pagado": "$1,401,471.00",
+      "saldo": "-$114,603.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "11.7%"
+      "porcentaje": "108.9%"
     },
     {
       "nombre": "LIBRAMIENTO (PATZCUARO)",
       "pptoSiroc": "$1,505,525.01",
       "contratado": "$1,189,322.00",
-      "facturado": "$116,400.00",
-      "pagado": "$116,400.00",
-      "saldo": "$1,072,922.00",
+      "facturado": "$1,309,405.00",
+      "pagado": "$1,309,405.00",
+      "saldo": "-$120,083.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "9.8%"
+      "porcentaje": "110.1%"
     },
     {
       "nombre": "PIEDRAS NEGRAS",
       "pptoSiroc": "$1,460,000.00",
       "contratado": "$1,547,204.00",
-      "facturado": "$130,000.00",
-      "pagado": "$130,000.00",
-      "saldo": "$1,417,204.00",
+      "facturado": "$817,184.00",
+      "pagado": "$817,184.00",
+      "saldo": "$730,020.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "8.4%"
+      "porcentaje": "52.8%"
     },
     {
       "nombre": "CASAS GRANDES",
       "pptoSiroc": "$2,094,414.02",
       "contratado": "$1,695,892.00",
-      "facturado": "$400,000.00",
-      "pagado": "$400,000.00",
-      "saldo": "$1,295,892.00",
+      "facturado": "$1,421,276.00",
+      "pagado": "$1,421,276.00",
+      "saldo": "$274,616.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "23.6%"
+      "porcentaje": "83.8%"
     },
     {
       "nombre": "LA PAZ",
       "pptoSiroc": "$1,830,049.84",
       "contratado": "$1,833,095.00",
-      "facturado": "$140,000.00",
-      "pagado": "$301,300.00",
-      "saldo": "$1,531,795.00",
+      "facturado": "$819,565.00",
+      "pagado": "$980,865.00",
+      "saldo": "$852,230.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "16.4%"
+      "porcentaje": "53.5%"
     },
     {
       "nombre": "ROSARITO",
       "pptoSiroc": "$1,269,744.57",
       "contratado": "$1,280,362.00",
-      "facturado": "$170,000.00",
-      "pagado": "$170,000.00",
-      "saldo": "$1,110,362.00",
+      "facturado": "$1,010,655.00",
+      "pagado": "$1,010,655.00",
+      "saldo": "$269,707.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "13.3%"
+      "porcentaje": "78.9%"
     },
     {
       "nombre": "MARTÍNEZ DE LA TORRE",
       "pptoSiroc": "$1,649,711.53",
       "contratado": "$1,352,306.00",
-      "facturado": "$182,000.00",
-      "pagado": "$182,000.00",
-      "saldo": "$1,170,306.00",
+      "facturado": "$1,288,125.00",
+      "pagado": "$1,288,125.00",
+      "saldo": "$64,181.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "13.5%"
+      "porcentaje": "95.3%"
     },
     {
       "nombre": "CADEREYTA",
       "pptoSiroc": "$1,300,000.00",
       "contratado": "$1,314,916.00",
-      "facturado": "$0.00",
-      "pagado": "$0.00",
-      "saldo": "$1,314,916.00",
+      "facturado": "$523,455.00",
+      "pagado": "$523,455.00",
+      "saldo": "$791,461.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "0.0%"
+      "porcentaje": "39.8%"
     },
     {
       "nombre": "EL FUERTE",
       "pptoSiroc": "$1,399,119.88",
       "contratado": "$1,124,815.00",
-      "facturado": "$0.00",
-      "pagado": "$0.00",
-      "saldo": "$1,124,815.00",
+      "facturado": "$997,172.00",
+      "pagado": "$997,172.00",
+      "saldo": "$127,643.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "0.0%"
+      "porcentaje": "88.7%"
     },
     {
       "nombre": "VICENTE GUERRERO",
       "pptoSiroc": "$1,080,923.00",
       "contratado": "$1,213,523.00",
-      "facturado": "$0.00",
-      "pagado": "$0.00",
-      "saldo": "$1,213,523.00",
+      "facturado": "$935,858.00",
+      "pagado": "$935,858.00",
+      "saldo": "$277,665.00",
       "estatus": "Sin pendientes",
-      "porcentaje": "0.0%"
+      "porcentaje": "77.1%"
     },
     {
       "nombre": "COMALCALCO",
@@ -173,9 +173,9 @@
   "totalConsolidado": {
     "pptoSiroc": "$22,091,230.76",
     "contratado": "$20,426,393.89",
-    "facturado": "$2,205,908.50",
-    "pagado": "$2,367,208.50",
-    "saldo": "$18,059,185.39",
-    "porcentaje": "11.6%"
+    "facturado": "$14,372,898.50",
+    "pagado": "$14,534,198.50",
+    "saldo": "$5,892,195.39",
+    "porcentaje": "71.2%"
   }
 }
